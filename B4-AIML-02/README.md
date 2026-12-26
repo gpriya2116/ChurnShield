@@ -1,7 +1,37 @@
-# B4-AIML-02
+# ChurnShield – Telecom Customer Retention Platform
 
-## ChurnShield
+## Project Overview
+ChurnShield is a machine learning-based telecom customer retention platform designed to predict customer churn and support data-driven retention strategies.
 
-Telecom Retention Decisioning Platform with Uplift Modeling, Offer Optimization, and Campaign Experimentation.
+The project combines churn prediction, uplift modeling, offer optimization, and campaign experimentation to help telecom businesses improve customer retention.
 
-This folder contains the implementation of Project 2 assigned by Nexvia Technologies.
+## Project Objectives
+- Analyze telecom customer data.
+- Identify customers who are likely to churn.
+- Develop machine learning models for churn prediction.
+- Apply uplift modeling for customer targeting.
+- Optimize retention offers and campaign strategies.
+
+## Project Structure
+- `dataset/` – Raw and processed datasets.
+- `notebooks/` – Jupyter notebooks for analysis and model development.
+- `src/` – Python source code.
+- `models/` – Trained machine learning models.
+- `reports/` – Project reports and evaluation results.
+- `requirements.txt` – Required Python packages.
+- `.gitignore` – Files excluded from version control.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Project Type
+One-Month Internship Project
+
+## Project Status
+Project development and implementation in progress.
