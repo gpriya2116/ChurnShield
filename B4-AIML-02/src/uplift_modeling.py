@@ -1,17 +1,26 @@
+
 """
 ChurnShield - Uplift Modeling Module
 
-This module estimates the impact of retention campaigns
-on customer behavior.
+Estimates the difference between treated and
+control customer outcomes when treatment data
+is available.
 """
 
 import pandas as pd
-import numpy as np
-
 from sklearn.ensemble import RandomForestRegressor
 
 
 def train_uplift_model(data, treatment_column, target_column):
+    """
+    Train separate models for treatment and control groups.
+    """
+
+    if treatment_column not in data.columns:
+        raise ValueError(
+            f"Treatment column '{treatment_column}' not found. "
+            "Uplift modeling requires campaign treatment data."
+        )
 
     X = data.drop(columns=[treatment_column, target_column])
 
@@ -23,6 +32,11 @@ def train_uplift_model(data, treatment_column, target_column):
 
     treated_target = target[treatment == 1]
     control_target = target[treatment == 0]
+
+    if len(treated_data) == 0 or len(control_data) == 0:
+        raise ValueError(
+            "Both treatment and control groups must contain data."
+        )
 
     treated_model = RandomForestRegressor(random_state=42)
     control_model = RandomForestRegressor(random_state=42)
