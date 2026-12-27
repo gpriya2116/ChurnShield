@@ -34,4 +34,5 @@ The project combines churn prediction, uplift modeling, offer optimization, and 
 One-Month Internship Project
 
 ## Project Status
-Project development and implementation in progress.
+
+Project implementation and documentation completed.
