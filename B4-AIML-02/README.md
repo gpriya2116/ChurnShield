@@ -1,9 +1,10 @@
 # ChurnShield – Telecom Customer Retention Platform
 
 ## Project Overview
+
 ChurnShield is a machine learning-based telecom customer retention platform designed to predict customer churn and support data-driven retention strategies.
 
-The project combines churn prediction, uplift modeling, offer optimization, and campaign experimentation to help telecom businesses improve customer retention.
+The project focuses on churn prediction, customer analysis, and retention campaign optimization to help telecom businesses improve customer retention.
 
 ## Project Objectives
 - Analyze telecom customer data.
