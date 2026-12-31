@@ -10,7 +10,6 @@ The project focuses on churn prediction, customer analysis, and retention campai
 - Analyze telecom customer data.
 - Identify customers who are likely to churn.
 - Develop machine learning models for churn prediction.
-- Apply uplift modeling for customer targeting.
 - Optimize retention offers and campaign strategies.
 
 ## Project Structure
