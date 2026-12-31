@@ -1,3 +1,3 @@
 # Reports
 
-This folder contains project documentation, exploratory data analysis reports, model evaluation results, performance metrics, and other reports generated during the ChurnShield project.
+This folder contains the final ChurnShield project report, documenting the project objectives, dataset, preprocessing, model development, evaluation results, and conclusion.
